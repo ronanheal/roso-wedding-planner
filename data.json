@@ -4182,7 +4182,6 @@
    "L4-a-2": "scarlett-warwick",
    "L4-b-0": "keira-freeson",
    "L4-b-1": "siena-frost",
-   "L4-a-3": "boston-malatai",
    "L4-b-2": "george-frost",
    "L4-b-3": "bruno-quinn",
    "L4-a-5": "india-hughes",
@@ -4229,7 +4228,8 @@
    "L3-b-3": "john-warwick",
    "L2-a-11": "greg-thomas",
    "L1-b-11": "marcus-hertzke",
-   "L1-b-7": "jake-blow"
+   "L1-b-7": "jake-blow",
+   "L4-a-4": "boston-malatai"
   },
   "locked": {
    "alesi-hertzke": true,
