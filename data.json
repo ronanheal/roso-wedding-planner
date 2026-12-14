@@ -4199,7 +4199,6 @@
    "L1-b-1": "luca-ensor",
    "L2-b-10": "shalese-hertzke",
    "L2-b-11": "rudi-hertzke",
-   "L1-b-11": "greg-thomas",
    "L1-a-11": "samuel-peez",
    "L1-a-10": "bella-hertzke",
    "L1-b-10": "emma-hertzke",
@@ -4229,7 +4228,8 @@
    "L3-b-6": "sean-hurndell",
    "L3-b-4": "amiee-gardiner",
    "L3-b-3": "john-warwick",
-   "L2-a-11": "marcus-hertzke"
+   "L2-a-11": "greg-thomas",
+   "L1-b-11": "marcus-hertzke"
   },
   "locked": {
    "alesi-hertzke": true,
